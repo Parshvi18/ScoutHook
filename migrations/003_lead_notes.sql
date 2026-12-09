@@ -1,0 +1,1 @@
+ALTER TABLE lead_reviews ADD COLUMN IF NOT EXISTS notes text NOT NULL DEFAULT '';
